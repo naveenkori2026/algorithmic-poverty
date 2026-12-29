@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Algorithmic Poverty: Research Data and Supplementary Calculations"
+authors:
+  - family-names: Kori
+    given-names: Naveen Kumar Samuel
+type: dataset
+version: 1.0.0
+repository-code: "https://github.com/naveenkori2026/algorithmic-poverty"
+keywords:
+  - Algorithmic poverty
+  - Artificial intelligence
+  - Cumulative capability disadvantage
+  - Digital inequality
+  - Poverty measurement
+  - Development economics
